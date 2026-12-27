@@ -7,6 +7,10 @@ permalink: /publications/
 
 2026 <br>
 
+[**Investigating the resistome, taxonomic composition, and mobilome of bacterial communities in hospital wastewaters of Metro Manila using a shotgun metagenomics approach.**](https://journals.asm.org/doi/10.1128/spectrum.03963-25)<br>
+J.C. Santos, D.J. Go, R. Unciano, P. Yu, <u>A. Lao</u>, M.L. Enriquez, L. Espiritu, and A.M. Shrestha.  *Microbiology Spectrum, e03963-25, 2026.*
+
+
 [**Parameter-Minimal Analysis of Carbon Dioxide Removal through Direct Air Capture.**](https://match.pmf.kg.ac.rs/issues/m95n3/m95n3_09325.html)<br>
 N. Fortun, <u>A. Lao</u>, E. Mendoza, L. Razon. <br>
 *MATCH Communication in Mathematical and Computer Chemistry, 95 (3), 695-729, 2026.*
