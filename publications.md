@@ -259,6 +259,16 @@ O. Wolkenhauer, <u>A. Lao</u>, S. Omholt, and H. Martens. <br>
 
 <i class="fa-solid fa-comments"></i> &nbsp; **CONFERENCE PROCEEDINGS**
 
+2026 <br>
+[**Pochonia chlamydosporia as a Biological Control for Parasitic Roundworms.**](https://animorepository.dlsu.edu.ph/researchcongress/vol14/iss2/7) <br>
+C Abasta, MJ Flores and <u>A Lao</u>. <br>
+*DLSU Research Congress: Vol. 14, Article 7.*
+
+[**A Mathematical Model of Soil-Transmitted Helminths Transmission with Mass Drug Administration Intervention.**](https://animorepository.dlsu.edu.ph/researchcongress/vol14/iss8/4) <br>
+C Alib, MJ Flores and <u>A Lao</u>. <br>
+*DLSU Research Congress: Vol. 14, Article 4.*
+
+
 2024 <br>
 [**Applying Two-Layer Stacked Long Short Term Memory Neural Network on AUDUSD Currency.**]() <br>
 A Pagaygay, LG Lim and <u>A Lao</u>. <br>
