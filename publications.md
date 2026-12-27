@@ -7,6 +7,9 @@ permalink: /publications/
 
 2026 <br>
 
+[**Assessing tipping-point risk in carbon dioxide removal with a network-based framework.**](https://www.oaepublish.com/articles/cf.2026.70)<br>
+J.L.U. Candido, C.J.M. Aguilar, S.A.L. Aquino, M.E.D. Pelagio, N.T. Fortun, K.P. Nocum, J.M. Catibog, D.M. Magpantay, <u>A. Lao</u>, L.F. Razon, and E.R. Mendoza.  *Carbon Footprints 2026, 5, 53.*
+
 [**Investigating the resistome, taxonomic composition, and mobilome of bacterial communities in hospital wastewaters of Metro Manila using a shotgun metagenomics approach.**](https://journals.asm.org/doi/10.1128/spectrum.03963-25)<br>
 J.C. Santos, D.J. Go, R. Unciano, P. Yu, <u>A. Lao</u>, M.L. Enriquez, L. Espiritu, and A.M. Shrestha.  *Microbiology Spectrum, e03963-25, 2026.*
 
