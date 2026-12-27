@@ -31,6 +31,7 @@ PROFESSIONAL EXPERIENCE
 
 AWARDS
 
+2024 - 2026 | **Evelyn D. Ang Distinguished Professorial Chair in Mathematics and Statistics for the Health Sciences** <br> De La Salle University, Taft Avenue, Manila, 1004 Philippines
 2025 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |  **PAASE Rising Star** <br> Philippine-American Academy of Science and Technology
 2020 | **Outstanding Scientific Paper Award** <br> Philippines National Academy of Science and Technology
 2018 - 2023 | **Br. C. John Lynan FSC Professorial Chair in Mathematics** <br> De La Salle University, Taft Avenue, Manila, 1004 Philippines
