@@ -23,8 +23,9 @@ GRADUATE STUDENTS MENTORSHIP
 
 UNDERGRADUATE STUDENTS MENTORSHIP
 
-2025         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | **Improving Neural Network Efficiency through Adam Optimization and l2, l0 Regularization** <br> Markus Nikolo C. Reynoso (BS in Mathematics)
-| **Understanding Dietary Patterns through Stability-Based Validation using Cluster and Network Analysis** <br> Antonio Luis P. Guidote1 (BS in Mathematics) & Alwyn Nicholson R. Ortega (BS in Statistics; co-adviser)
+2026         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | **Simulations of the Advection-Diffusion Equation for Traffic Flow: A Finite Element Approach** <br> Iverson Paul V. Alay  & Alwyn Joshua Samuel P. Habos (BS in Mathematics; co-adviser)
+2025         | **Improving Neural Network Efficiency through Adam Optimization and l2, l0 Regularization** <br> Markus Nikolo C. Reynoso (BS in Mathematics)
+| **Understanding Dietary Patterns through Stability-Based Validation using Cluster and Network Analysis** <br> Antonio Luis P. Guidote (BS in Mathematics) & Alwyn Nicholson R. Ortega (BS in Statistics; co-adviser)
 2023 | **An Analysis of Crop-Livestock Systems Using Strongly Connected Components and Multi-Objective Optimization** <br> Ma. Clarisa Hilario & Jose Paolo Guarisma (BS in Mathematics)
 2021 - 2022 | **A Livability Evaluation Framework Using a Multi-Source Data and Network Science Approach– Applied to the Cities of Bacoor and Makati, Philippines** <br> Richard Lawrence Lance Jao & Deanne Jaimelyn Ong (BS in Mathematics; co-adviser)
 2018 - 2019 | **Dynamical Models on the Interaction between Spreaders of and Exposed to Truth and Rumor** <br> Juan Miguel Augusto M. Feria & Michael Lawrence S. Oliva (BS in Mathematics)
